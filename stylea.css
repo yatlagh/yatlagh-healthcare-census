@@ -1,0 +1,14 @@
+:root { --brand:#d32f2f; --brand-dark:#a02121; }
+body { background:#f7f8fb; }
+.brand { color:var(--brand); font-weight:700; }
+.hero { background:linear-gradient(135deg, var(--brand), var(--brand-dark)); }
+.app-logo { width:42px; height:42px; object-fit:cover; border-radius:10px; }
+.shadow-soft { box-shadow:0 8px 30px rgba(0,0,0,0.08); }
+.btn-primary, .btn-outline-light:hover { background-color:var(--brand)!important; border-color:var(--brand)!important; }
+.progress-bar { background-color:var(--brand)!important; }
+a, .nav-link.active, .nav-link:focus { color:var(--brand); }
+.card-hover { transition:transform .18s ease, box-shadow .18s ease; }
+.card-hover:hover { transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.12); }
+.chip { background:#ffe5e5; color:#701414; border-radius:999px; padding:.25rem .5rem; font-size:.8rem; }
+.footer { color:#6b7280; }
+.avatar { min-width:56px; min-height:56px; display:flex; align-items:center; justify-content:center; border:1px solid rgba(0,0,0,.05); }
